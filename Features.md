@@ -1,7 +1,7 @@
 # Features
 
 ### This mod base features are:
-* **Co-op mode seed is NOT synced**
+* **Co-op mode seed is NOT synced** this is so each player finds different items to trade on their respective worlds
 * UI shows the amount of players and their locations
 * Sending spells on the holy mountains
 * Each holy mountain has 2 altar like pillars to Receive (left altar) and Send (right altar) spells
