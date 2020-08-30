@@ -12,7 +12,7 @@
 ### Optional features the host can turn on are:
 * Synced steve: If a player angers the gods they will be angered for everyone on the run
 * Shared Orbs: Once you pick an orb everyone else on the run will also get the same orb
-* Sharing HP plus hearts: once you pick a heart you will receive 25/X HP X is the amount of players in the run but so will everyone else
+* Sharing HP plus hearts: once you pick a heart you will receive 25/X HP X is the number of players in the run but so will everyone else
 * Send gold: allows using the UI to set an amount of gold to send to a player in a holy mountain
 * Sending wands: allows the use of the right altar to send wands to another player in a holy mountain
 * Send Flasks: allows the use of the right altar to send flasks to another player in a holy mountain, the flask will be marked and the right altar will reject it the next time to prevent passing it around without switching containers
