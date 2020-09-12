@@ -30,4 +30,3 @@ Host: soler91 | channel: solerbot91
 2. Type the twitch channel the person hosting provided you
 3. Click join and wait for it to stop spinning (if it doesnt stop spinning in 10 seconds relaunch the app)
 4. Start a new game, if it says Twitchbot connected at the bottom left and you can't move then its working
-5. Click the ready button and wait for host to start the run
