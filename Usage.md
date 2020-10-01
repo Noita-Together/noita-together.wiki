@@ -1,5 +1,7 @@
 # How to use
 
+## [(optional) videotutorial](https://www.youtube.com/watch?v=dIPQ2Vu6IUI)
+
 1. [Download the latest app and mod (noita-together .zip and .exe) from the releases page ](https://github.com/soler91/noita-together/releases)
 2. Unzip the mod on your noita mods folder
 3. Enable unsafe mods to the right side of your mod list
