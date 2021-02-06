@@ -40,6 +40,18 @@
 
 
 # In-game things
+### Make sure the mod is enabled
+
+![Enabled mod](https://i.imgur.com/q0hqE8C.png)
+
+Enable unsafe mods at the right side of your mods page
+
+![unsafe mods](https://i.imgur.com/cR1SWSE.png)
+
+this warning is a bit of an overreaction whatever
+
+![ew](https://i.imgur.com/wwA7fb6.png)
+
 1. You wont be able to move until host starts the run
 2. If you restart the app/game you will need the host to click the start run button again
 3. Mod has 4 main buttons at the top left of the screen, Hide/Show ghosts, Hide/Show Chat messages, Open/Close Player List, Open/Close Item bank
