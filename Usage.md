@@ -1,6 +1,6 @@
 # How to use the app
 
-First of all install it first, follow installation instructions here
+[First of all install it first, follow installation instructions here](https://github.com/soler91/noita-together/wiki/Installation)
 
 1. Open the app (wow ik1)
 2. It will detect where your noita folder is GOG and Steam only sorry
