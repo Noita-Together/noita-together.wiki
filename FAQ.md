@@ -1,21 +1,21 @@
 How to install?
 **[(click here for instructions)](https://github.com/soler91/noita-together/wiki/Installation)**
 
-Where does it go?
+### Where does it go?
 The application can go anywhere, just for the love of god avoid putting it inside your noita folder or even worse your noita mods folder
 
-How do I update it?
+### How do I update it?
 It updates automatically when you open the app
 
-Do I need to remove previous versions of Noita Together?
+### Do I need to remove previous versions of Noita Together?
 Only if its version v0.1.28 and below which are not compatible with the new one
 
-How do i chat
+### How do i chat
 You chat by joining a room and using the chat box in the app only, the reason for no chatbox in game was because it took too much space and was overall inconvenient
 
-The mod doesn't appear in my mod list
+### The mod doesn't appear in my mod list
 Something is preventing the app from downloading/writting the files to your noita mods folder (reason for which the app requires admin privileges)
 
-My ready state stays as not ready after starting the game enabled while being in a room
+### My ready state stays as not ready after starting the game enabled while being in a room
 The mod might not be running properly, check that your noita-together folder inside your mods has a bin folder with a file called pollws.dll if its not there your antivirus or something else might've prevented it from being downloaded (that is the library used for communicating with the app)
 
