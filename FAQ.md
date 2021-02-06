@@ -1,4 +1,5 @@
-How to install?
+### How to install?
+
 **[(click here for instructions)](https://github.com/soler91/noita-together/wiki/Installation)**
 
 ### Where does it go?
