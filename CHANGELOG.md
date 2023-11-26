@@ -1,4 +1,4 @@
-Changes from the first release after forking from [https://github.com/soler91/noita-together](https://github.com/soler91/noita-together)
+Changes from the first release after forking from [https://github.com/soler91/noita-together](https://github.com/soler91/noita-together). Any future changelogs can be found in the releases
 
 # Noita Together Core
 
