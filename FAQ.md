@@ -11,6 +11,9 @@ It updates automatically when you open the app
 ### Do I need to remove previous versions of Noita Together?
 Only if its version v0.1.28 and below which are not compatible with the new one
 
+### How do I disable progress?
+In the mod settings in Noita, please see the Noita Together mod settings. Progress is ON by default
+
 ### How do i chat
 You chat by joining a room and using the chat box in the app only, the reason for no chatbox in game was because it took too much space and was overall inconvenient
 
