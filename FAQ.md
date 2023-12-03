@@ -23,5 +23,8 @@ Something is preventing the app from downloading/writing the files to your noita
 ### My ready state stays as not ready after starting the game enabled while being in a room
 The mod might not be running properly, check that your noita-together folder inside your mods has a bin folder with a file called pollws.dll if its not there your antivirus or something else might've prevented it from being downloaded (that is the library used for communicating with the app)
 
+### Noita Together cannot see my game / Other random issues
+Ensure you have x86 VC++ [https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). If that does not work, file a bug here
+
 ### Found a bug / Got a suggestion
 Make a new issue [here](https://github.com/Noita-Together/noita-together/issues) with a detailed description
