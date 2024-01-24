@@ -23,6 +23,9 @@ Something is preventing the app from downloading/writing the files to your noita
 ### My ready state stays as not ready after starting the game enabled while being in a room
 The mod might not be running properly, check that your noita-together folder inside your mods has a bin folder with a file called pollws.dll if its not there your antivirus or something else might've prevented it from being downloaded (that is the library used for communicating with the app)
 
+### Can't connect to noita-together.unicast.link
+Failing to connect to `noita-together.unicast.link` indicates you are still running the original 0.9.40 Soler91 release of Noita Together. Unfortunately, due to backend lobby server changes, that version no longer works. You will need to install the latest release to continue using Noita Together.
+
 ### Noita Together cannot see my game / Other random issues
 Ensure you have x86 VC++ [https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). If that does not work, file a bug here
 
